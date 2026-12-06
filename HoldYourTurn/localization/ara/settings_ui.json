@@ -1,0 +1,10 @@
+{
+  "HOLDYOURTURN.mod_title": "أمسِك دورك",
+  "HOLDYOURTURN-TURN_HOLD_TIME.title": "مدة تعليق الدور",
+  "HOLDYOURTURN-TURN_HOLD_TIME.hover.desc": "كلما كسبت طاقة إضافية أو سحبًا إضافيًا لبطاقة، يُقفل زر «إنهاء الدور» للمدة المحددة هنا.",
+  "HOLDYOURTURN-TURN_HOLD_TIME.sliderFormat": "{0:0.0}ث",
+  "HOLDYOURTURN-POTION_INTERRUPTS_TURN_END.title": "الجرعات تقاطع إنهاء الدور",
+  "HOLDYOURTURN-POTION_INTERRUPTS_TURN_END.hover.desc": "عندما يستخدم لاعب آخر جرعة تؤثر فيك، عُدّها ككسب طاقة إضافية أو سحب بطاقة: يتأخر زر «إنهاء الدور» بالقدر المحدد.",
+  "HOLDYOURTURN-SMART_MODE.title": "الوضع الذكي",
+  "HOLDYOURTURN-SMART_MODE.hover.desc": "تجريبي: يوقف حماية إنهاء الدور مؤقتًا عندما لا تكون لديك بطاقات قابلة للعب في يدك ولا جرعات تمنح طاقة أو سحبًا."
+}
